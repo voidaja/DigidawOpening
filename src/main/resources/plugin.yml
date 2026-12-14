@@ -1,0 +1,15 @@
+name: DigidawOpening
+version: 1.0.0
+main: id.digidaw.opening.OpeningPlugin
+api-version: '26.1'
+description: Opening pengenalan member dengan perintah /play
+commands:
+  play:
+    description: Memutar opening pengenalan member
+    usage: /play [stop]
+    permission: digidaw.opening.play
+permissions:
+  digidaw.opening.play:
+    default: true
+  digidaw.opening.admin:
+    default: op

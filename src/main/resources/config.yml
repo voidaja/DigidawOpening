@@ -1,0 +1,26 @@
+# Durasi dalam tick (20 tick = 1 detik)
+tick-jalan: 56        # lama adegan masuk (berjalan atau jatuh)
+tick-jatuh: 32        # bagian dari tick-jalan yang dipakai untuk jatuh dari langit
+tick-pose: 76         # lama bergaya
+tick-pembuka: 100     # sinematik pembuka (0 = tanpa sinematik)
+tick-finale: 220      # lama adegan akhir ketika semua member berkumpul
+
+jarak-jalan: 7        # jarak berjalan dari tepi ke tengah panggung (blok)
+tinggi-jatuh: 16      # tinggi awal saat jatuh dari langit (blok)
+jarak-kamera: 6.8     # jarak kamera ke selatan panggung (blok)
+maks-kerumunan: 48    # jumlah member yang ikut berkumpul di adegan akhir
+jarak-kerumunan: 9    # jarak awal kerumunan berjalan dari utara panggung (blok)
+
+nama-server: "Digidaw Series"
+
+# Member diambil otomatis dari semua pemain yang pernah masuk ke server.
+# Nomor member = urutan pertama kali masuk (1 = yang paling awal).
+urutan: bergabung              # urutan tampil: bergabung | nama | acak
+maksimal: 0                    # batasi jumlah member yang ditampilkan (0 = semua)
+lewati-diblokir: true          # pemain yang diblokir (ban) tidak ikut ditampilkan
+kutipan-default: "Bergabung sejak {tanggal}"   # teks di bawah nama bila belum diberi kutipan
+
+otomatis-pemain-baru: false    # true = putar intro untuk pemain yang baru pertama kali masuk
+
+# Diisi otomatis oleh perintah /play panggung
+stage: {}
